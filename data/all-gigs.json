@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "startTime": "18:00",
-    "endTime": "21:00",
-    "venue": "Private Event",
-    "location": "Zachary, LA",
-    "band": "Night Hog",
-    "timeLabel": "18:00 – 21:00",
-    "private": true,
-    "url": ""
-  },
-  {
     "date": "2026-12-12",
     "startTime": "20:00",
     "endTime": "1:00",
