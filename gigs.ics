@@ -6,13 +6,23 @@ METHOD:PUBLISH
 X-WR-CALNAME:Jordan Tupper Performances
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-UID:4da0298cc0286a3eb26e776142c07ad7bde725ac@jordantuppermusic.com
-DTSTAMP:20261216T201536Z
-SUMMARY:Night Hog — The Moonlight Inn
-DESCRIPTION:Night Hog performance at The Moonlight Inn. Time: 21:00 – 00:
- 00. Source: jordantuppermusic.com
-LOCATION:French Settlement\, LA
-DTSTART;TZID=America/Chicago:20261219T210000
-DTEND;TZID=America/Chicago:20261219T000000
+UID:fd77412646b112d1db49082560971d944bddb0e1@jordantuppermusic.com
+DTSTAMP:20261217T171223Z
+SUMMARY:Night Hog — BeerBellys
+DESCRIPTION:Night Hog performance at BeerBellys. Time: 21:00 – 01:00. Sou
+ rce: jordantuppermusic.com
+LOCATION:Plaquemine\, LA
+DTSTART;TZID=America/Chicago:20270109T210000
+DTEND;TZID=America/Chicago:20270109T010000
+END:VEVENT
+BEGIN:VEVENT
+UID:7cae5386eae3130c2e68d3702a71eb4cca5b22b0@jordantuppermusic.com
+DTSTAMP:20261217T171223Z
+SUMMARY:Night Hog — Ralph's Tavern Rakkasan
+DESCRIPTION:Night Hog performance at Ralph's Tavern Rakkasan. Time: 21:00
+  – 01:00. Source: jordantuppermusic.com
+LOCATION:St. Francisville\, LA
+DTSTART;TZID=America/Chicago:20270123T210000
+DTEND;TZID=America/Chicago:20270123T010000
 END:VEVENT
 END:VCALENDAR
